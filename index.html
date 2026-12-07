@@ -169,6 +169,7 @@
         <div class="field"><label for="phone">WhatsApp (optional)</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
         <div class="field"><label for="city">City (optional)</label><input id="city" name="city" autocomplete="address-level2"></div>
       </div>
+      <div class="field"><label for="insta">Instagram username (optional)</label><input id="insta" name="insta" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="@yourname"></div>
       <div class="field"><label for="work">What best describes you?</label>
         <select id="work" name="work">
           <option>Window / door fabricator</option>
@@ -200,7 +201,7 @@
 <script>
 // Beta sign-up. FORM_ACTION: a Google Form "formResponse" URL with its entry ids; until set, the details go by e-mail.
 const FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSfFl1Y6rrq8B3uly28Ilko8HFQurtd9qMZEtXNdvsNPv6n3ig/formResponse';
-const ENTRY = { name: 'entry.960835226', gmail: 'entry.1089995100', phone: 'entry.1334987685', city: 'entry.96152735', work: 'entry.502158687' };
+const ENTRY = { name: 'entry.960835226', gmail: 'entry.1089995100', phone: 'entry.1334987685', city: 'entry.96152735', work: 'entry.502158687', insta: 'entry.1239646842' };
 const f = document.getElementById('f'), msg = document.getElementById('msg');
 f.addEventListener('submit', async e => {
   e.preventDefault();
@@ -215,7 +216,7 @@ f.addEventListener('submit', async e => {
     catch { return say('Could not send. Check your connection and try again.'); }
     document.getElementById('donetext').textContent = "You’re on the list. We’ll add your Gmail to the Google Play beta and message you.";
   } else {
-    const lines = [`Name: ${d.name}`, `Gmail: ${d.gmail}`, `WhatsApp: ${d.phone || '-'}`, `City: ${d.city || '-'}`, `Work: ${d.work}`];
+    const lines = [`Name: ${d.name}`, `Gmail: ${d.gmail}`, `WhatsApp: ${d.phone || '-'}`, `City: ${d.city || '-'}`, `Instagram: ${d.insta || '-'}`, `Work: ${d.work}`];
     location.href = 'mailto:wincraftsupport@gmail.com?subject=' + encodeURIComponent('WinCraft beta request') + '&body=' + encodeURIComponent(lines.join('\n'));
   }
   document.getElementById('fields').style.display = 'none';
