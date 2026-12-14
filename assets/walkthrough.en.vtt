@@ -1,142 +1,154 @@
 WEBVTT
 
-00:00:00.300 --> 00:00:05.680
+00:00:00.300 --> 00:00:05.634
 Welcome to WinCraft, the field studio for aluminium window and door fabricators.
 
-00:00:05.680 --> 00:00:11.868
+00:00:05.634 --> 00:00:11.768
 In this video we follow one project from the first site measurement to a finished quotation.
 
-00:00:11.868 --> 00:00:14.087
+00:00:11.768 --> 00:00:13.969
 You start in the Studio.
 
-00:00:14.087 --> 00:00:18.257
-From here you begin a new project or open the project library.
+00:00:13.969 --> 00:00:20.436
+From here you begin a new project, open the project library, or follow the first quotation guide.
 
-00:00:18.257 --> 00:00:22.830
+00:00:20.436 --> 00:00:24.970
 The bar at the bottom switches between Studio, Projects and Company.
 
-00:00:23.430 --> 00:00:27.431
+00:00:25.570 --> 00:00:31.565
 Before your first quotation, set up the Company screen once.
 
-00:00:27.431 --> 00:00:33.365
-Add your company name, address, mobile number and email, and choose your logo and slogan.
+00:00:31.565 --> 00:00:41.157
+Add your company name, address, mobile number, email and GSTIN, and choose your logo and slogan.
 
-00:00:33.365 --> 00:00:35.698
-They appear on every PDF you share.
+00:00:41.157 --> 00:00:44.554
+They appear on the PDFs you share.
 
-00:00:35.698 --> 00:00:41.566
-Under Quotation setup, set your default GST rate, installation period and payment terms.
+00:00:44.554 --> 00:00:53.946
+Under Quotation setup, set your default unit, GST rate, installation period and payment terms.
 
-00:00:41.566 --> 00:00:46.100
+00:00:53.946 --> 00:01:00.740
 Quotation numbers are made automatically from your company initials.
 
-00:00:46.700 --> 00:00:50.212
+00:01:01.340 --> 00:01:05.064
 Now tap New project.
 
-00:00:50.212 --> 00:00:58.620
-Choose the measurement unit for the whole project: millimetres, inches or feet.
-
-00:00:58.620 --> 00:01:04.261
+00:01:05.064 --> 00:01:11.045
 Enter the client name, phone number and site address.
 
-00:01:04.261 --> 00:01:14.478
-Stand at the site and tap the location button, and WinCraft adds a Google Maps link to the site.
+00:01:11.045 --> 00:01:18.606
+Choose the unit for the whole project: millimetres, inches or feet.
 
-00:01:14.478 --> 00:01:22.460
-Add the date and any notes, and set the powder coating shade for this site.
+00:01:18.606 --> 00:01:33.050
+Under More details, add the builder, notes and a Google Maps link to the site; at the site, the location button adds it for you.
 
-00:01:23.060 --> 00:01:27.172
+00:01:33.050 --> 00:01:39.370
+You can also set the powder coating shade for this site.
+
+00:01:39.970 --> 00:01:44.158
 Tap Add window.
 
-00:01:27.172 --> 00:01:31.284
-Choose the floor and the room.
+00:01:44.158 --> 00:01:53.803
+Choose the floor and the room; WinCraft gives each window a mark like W/0.1.
 
-00:01:31.284 --> 00:01:41.129
-Then pick the window type: fixed, casement, sliding, folding, louvre or custom.
+00:01:53.803 --> 00:02:05.479
+Then pick the window type: sliding, openable or fixed, door, folding, louvre, arch and more.
 
-00:01:41.129 --> 00:01:49.478
+00:02:05.479 --> 00:02:13.982
 To set the size, tap a dimension on the drawing and type the value.
 
-00:01:49.478 --> 00:01:53.590
+00:02:13.982 --> 00:02:18.170
 The drawing updates as you type.
 
-00:01:54.190 --> 00:01:56.389
+00:02:18.770 --> 00:02:20.969
 Measuring with a laser?
 
-00:01:56.389 --> 00:02:00.522
-Pair a supported Bluetooth laser measure once from the Studio.
+00:02:20.969 --> 00:02:25.302
+Connect a supported Bluetooth laser measure once from the Studio.
 
-00:02:00.522 --> 00:02:05.721
+00:02:25.302 --> 00:02:30.501
 In Auto mode, the first reading fills the width and the next fills the height.
 
-00:02:05.721 --> 00:02:07.920
+00:02:30.501 --> 00:02:32.700
 Nothing to read out or type.
 
-00:02:08.520 --> 00:02:13.410
+00:02:33.300 --> 00:02:36.080
 Next, describe the window.
 
-00:02:13.410 --> 00:02:23.042
-For a slider, set the track type and the glass and mesh shutters.
+00:02:36.080 --> 00:02:42.820
+The tabs at the top jump between Typology, Drawing, Glass, Hardware and Pricing.
 
-00:02:23.042 --> 00:02:33.712
-Choose the profile brand and series, the glass, and add a mesh or grill.
+00:02:42.820 --> 00:02:49.643
+For a slider, choose the sliding type, the track and the glass and mesh shutters.
 
-00:02:33.712 --> 00:02:45.270
-On the Hardware tab, add the lock, bearing and other hardware for this window.
+00:02:49.643 --> 00:02:54.024
+Add a grill or a sliding pleated net on the drawing.
 
-00:02:45.870 --> 00:02:52.138
-On the Pricing tab, enter the quantity and your rate, either per square foot or a fixed price.
+00:02:54.024 --> 00:02:59.500
+Then set the glass, and the lock and bearing on the Hardware tab.
 
-00:02:52.138 --> 00:02:56.538
+00:03:00.100 --> 00:03:07.168
+On the Pricing tab, choose per square foot or per window, and enter your rate before GST and the quantity.
+
+00:03:07.168 --> 00:03:11.568
 WinCraft never sets prices for you; it totals the rates you enter.
 
-00:02:56.538 --> 00:02:58.739
+00:03:11.568 --> 00:03:13.769
 Tap Save window.
 
-00:02:58.739 --> 00:03:03.473
+00:03:13.769 --> 00:03:18.503
 The window appears in your project with its drawing, size and quantity.
 
-00:03:03.473 --> 00:03:05.940
+00:03:18.503 --> 00:03:20.970
 Add every other opening the same way.
 
-00:03:06.540 --> 00:03:18.480
-Back on the project page, the totals update as you go: windows, area and the quotation total.
+00:03:21.570 --> 00:03:31.903
+Back on the project page, the totals update as you go: units, area and the quotation total including GST.
 
-00:03:18.480 --> 00:03:26.825
-Switch between cards and list, and search or filter your windows.
+00:03:31.903 --> 00:03:36.627
+Set prices fills rates for many windows at once.
 
-00:03:26.825 --> 00:03:39.150
+00:03:36.627 --> 00:03:44.992
+Search your windows, filter them by floor or type, and switch between cards and list.
+
+00:03:44.992 --> 00:03:54.440
 Under Hardware specifications, list the brands you will supply, and they print in the quotation.
 
-00:03:39.750 --> 00:03:42.589
+00:03:55.040 --> 00:03:57.918
 Tap Create quotation.
 
-00:03:42.589 --> 00:03:53.429
-WinCraft builds a branded PDF with every window drawn, its specifications and the totals, plus a delivery page and your terms.
+00:03:57.918 --> 00:04:07.164
+WinCraft builds a branded PDF with every window drawn, its specifications and the totals, plus your terms.
 
-00:03:53.429 --> 00:04:03.323
-From the project tools you also get the worksheet PDF, your measurement book for the workshop, and Excel schedules.
+00:04:07.164 --> 00:04:17.370
+From the project tools you also get the worksheet PDF, your measurement book for the workshop, and an Excel schedule.
 
-00:04:03.323 --> 00:04:06.420
+00:04:17.370 --> 00:04:20.510
 Share them on WhatsApp or save them.
 
-00:04:07.020 --> 00:04:11.299
+00:04:21.110 --> 00:04:25.777
 Every project is kept in the Project library.
 
-00:04:11.299 --> 00:04:21.760
-Filter by pending, approved or rejected, set a follow-up reminder, and call or WhatsApp the client in one tap.
+00:04:25.777 --> 00:04:39.880
+Search by name or number, filter by pending, approved or rejected, set a follow-up reminder, and call or WhatsApp the client in one tap.
 
-00:04:22.360 --> 00:04:25.121
+00:04:40.480 --> 00:04:42.988
 Working in bright sunlight?
 
-00:04:25.121 --> 00:04:29.472
+00:04:42.988 --> 00:04:46.940
 Switch between light and dark with the theme button.
 
-00:04:29.472 --> 00:04:35.497
+00:04:46.940 --> 00:04:52.412
 Your projects stay on your device; back them up from the Company screen.
 
-00:04:35.497 --> 00:04:38.258
+00:04:52.412 --> 00:04:54.920
+Want to see a finished example?
+
+00:04:54.920 --> 00:04:57.428
+Open the sample project.
+
+00:04:57.428 --> 00:04:59.936
 That's WinCraft.
 
-00:04:38.258 --> 00:04:41.940
+00:04:59.936 --> 00:05:03.280
 Measure, design and quote, all in one place.

@@ -1,142 +1,154 @@
 WEBVTT
 
-00:00:00.300 --> 00:00:06.032
+00:00:00.300 --> 00:00:06.467
 WinCraft में आपका स्वागत है, aluminium window और door fabricators के लिए field studio.
 
-00:00:06.032 --> 00:00:12.365
-इस video में हम एक project को site measurement से लेकर तैयार quotation तक step by step देखेंगे.
+00:00:06.467 --> 00:00:12.348
+इस video में हम एक project को site measurement से लेकर तैयार quotation तक देखेंगे.
 
-00:00:12.365 --> 00:00:14.631
+00:00:12.348 --> 00:00:14.786
 App Studio screen से शुरू होता है.
 
-00:00:14.631 --> 00:00:19.164
-यहाँ से आप नया project बना सकते हैं या project library खोल सकते हैं.
+00:00:14.786 --> 00:00:21.026
+यहाँ से नया project बनाएँ, project library खोलें, या first quotation guide follow करें.
 
-00:00:19.164 --> 00:00:22.830
+00:00:21.026 --> 00:00:24.970
 नीचे की bar से Studio, Projects और Company के बीच जाएँ.
 
-00:00:23.430 --> 00:00:27.341
+00:00:25.570 --> 00:00:31.325
 पहली quotation से पहले Company screen एक बार set करें.
 
-00:00:27.341 --> 00:00:33.425
-Company का नाम, address, mobile number और email डालें, और अपना logo और slogan चुनें.
+00:00:31.325 --> 00:00:41.023
+Company का नाम, address, mobile number, email और GSTIN डालें, और अपना logo और slogan चुनें.
 
-00:00:33.425 --> 00:00:35.815
-ये हर PDF पर आते हैं.
+00:00:41.023 --> 00:00:44.967
+ये आपकी share की हुई PDFs पर आते हैं.
 
-00:00:35.815 --> 00:00:41.682
-Quotation setup में default GST rate, installation period और payment terms डालें.
+00:00:44.967 --> 00:00:54.239
+Quotation setup में default unit, GST rate, installation period और payment terms डालें.
 
-00:00:41.682 --> 00:00:46.100
+00:00:54.239 --> 00:01:00.740
 Quotation number आपकी company के initials से अपने आप बनता है.
 
-00:00:46.700 --> 00:00:50.531
+00:01:01.340 --> 00:01:05.350
 अब New project दबाएँ.
 
-00:00:50.531 --> 00:00:58.543
-पूरे project के लिए measurement unit चुनें: millimetre, inch या feet.
-
-00:00:58.543 --> 00:01:04.696
+00:01:05.350 --> 00:01:11.789
 Client का नाम, phone number और site का address डालें.
 
-00:01:04.696 --> 00:01:14.913
-Site पर खड़े होकर location button दबाएँ, WinCraft site का Google Maps link जोड़ देता है.
+00:01:11.789 --> 00:01:18.715
+पूरे project के लिए unit चुनें: millimetre, inch या feet.
 
-00:01:14.913 --> 00:01:22.460
-Date और notes डालें, और इस site का powder coating shade set करें.
+00:01:18.715 --> 00:01:33.416
+More details में builder, notes और site का Google Maps link जोड़ें; site पर location button यह link अपने आप जोड़ देता है.
 
-00:01:23.060 --> 00:01:27.189
+00:01:33.416 --> 00:01:39.370
+इस site का powder coating shade भी यहीं set करें.
+
+00:01:39.970 --> 00:01:44.317
 Add window दबाएँ.
 
-00:01:27.189 --> 00:01:31.318
-Floor और room चुनें.
+00:01:44.317 --> 00:01:53.142
+Floor और room चुनें; WinCraft हर window को W/0.1 जैसा mark देता है.
 
-00:01:31.318 --> 00:01:40.702
-फिर window type चुनें: fixed, casement, sliding, folding, louvre या custom.
+00:01:53.142 --> 00:02:04.602
+फिर window type चुनें: sliding, openable या fixed, door, folding, louvre, arch और बाकी.
 
-00:01:40.702 --> 00:01:48.710
+00:02:04.602 --> 00:02:13.033
 Size डालने के लिए drawing पर dimension दबाएँ और value type करें.
 
-00:01:48.710 --> 00:01:53.590
+00:02:13.033 --> 00:02:18.170
 Type करते ही drawing update हो जाती है.
 
-00:01:54.190 --> 00:01:56.652
+00:02:18.770 --> 00:02:21.228
 Laser से measure करते हैं?
 
-00:01:56.652 --> 00:02:01.204
-Studio से supported Bluetooth laser measure एक बार pair करें.
+00:02:21.228 --> 00:02:25.996
+Studio से supported Bluetooth laser measure एक बार connect करें.
 
-00:02:01.204 --> 00:02:05.458
+00:02:25.996 --> 00:02:30.242
 Auto mode में पहली reading width भरती है और दूसरी height.
 
-00:02:05.458 --> 00:02:07.920
+00:02:30.242 --> 00:02:32.700
 न कुछ बोलना, न type करना.
 
-00:02:08.520 --> 00:02:13.910
+00:02:33.300 --> 00:02:36.538
 अब window की details डालें.
 
-00:02:13.910 --> 00:02:24.200
-Slider के लिए track type, glass shutters और mesh shutter चुनें.
+00:02:36.538 --> 00:02:43.309
+ऊपर के tabs से Typology, Drawing, Glass, Hardware और Pricing पर जाएँ.
 
-00:02:24.200 --> 00:02:34.327
-Profile brand और series, glass चुनें, और mesh या grill जोड़ें.
+00:02:43.309 --> 00:02:49.687
+Slider के लिए sliding type, track और glass व mesh shutters चुनें.
 
-00:02:34.327 --> 00:02:45.270
-Hardware tab में इस window का lock, bearing और बाकी hardware डालें.
+00:02:49.687 --> 00:02:54.299
+Drawing पर grill या sliding pleated net जोड़ें.
 
-00:02:45.870 --> 00:02:51.377
-Pricing tab में quantity और अपना rate डालें, per square foot या fixed price.
+00:02:54.299 --> 00:02:59.500
+फिर glass चुनें, और Hardware tab में lock और bearing.
 
-00:02:51.377 --> 00:02:56.738
+00:03:00.100 --> 00:03:06.987
+Pricing tab में per square foot या per window चुनें, और GST से पहले का अपना rate और quantity डालें.
+
+00:03:06.987 --> 00:03:12.135
 WinCraft आपके लिए price तय नहीं करता, आपके डाले हुए rate का total करता है.
 
-00:02:56.738 --> 00:02:59.129
+00:03:12.135 --> 00:03:14.431
 Save window दबाएँ.
 
-00:02:59.129 --> 00:03:03.549
+00:03:14.431 --> 00:03:18.674
 Window drawing, size और quantity के साथ project में दिखती है.
 
-00:03:03.549 --> 00:03:05.940
+00:03:18.674 --> 00:03:20.970
 बाकी सभी openings इसी तरह जोड़ें.
 
-00:03:06.540 --> 00:03:17.828
-Project page पर totals साथ-साथ update होते हैं: windows, area और quotation total.
+00:03:21.570 --> 00:03:31.301
+Project page पर totals साथ-साथ update होते हैं: units, area और GST के साथ quotation total.
 
-00:03:17.828 --> 00:03:26.747
-Cards और list के बीच बदलें, और windows को search या filter करें.
+00:03:31.301 --> 00:03:36.167
+Set prices से कई windows के rate एक साथ भरें.
 
-00:03:26.747 --> 00:03:39.150
+00:03:36.167 --> 00:03:44.817
+Windows search करें, floor या type से filter करें, और cards व list के बीच बदलें.
+
+00:03:44.817 --> 00:03:54.440
 Hardware specifications में आप जो brands देंगे वो लिखें, वो quotation में print होते हैं.
 
-00:03:39.750 --> 00:03:42.608
+00:03:55.040 --> 00:03:57.958
 Create quotation दबाएँ.
 
-00:03:42.608 --> 00:03:54.297
-WinCraft आपकी branding के साथ PDF बनाता है, हर window की drawing, specifications और totals के साथ, साथ में delivery page और आपकी terms.
+00:03:57.958 --> 00:04:08.217
+WinCraft आपकी branding के साथ PDF बनाता है, हर window की drawing, specifications और totals के साथ, और आपकी terms भी.
 
-00:03:54.297 --> 00:04:02.697
-Project tools से worksheet PDF भी मिलती है, workshop के लिए measurement book, और Excel schedules.
+00:04:08.217 --> 00:04:16.707
+Project tools से worksheet PDF भी मिलती है, workshop के लिए measurement book, और Excel schedule.
 
-00:04:02.697 --> 00:04:06.420
+00:04:16.707 --> 00:04:20.510
 इन्हें WhatsApp पर share करें या save करें.
 
-00:04:07.020 --> 00:04:10.682
+00:04:21.110 --> 00:04:25.025
 हर project Project library में रहता है.
 
-00:04:10.682 --> 00:04:21.760
-Pending, approved या rejected से filter करें, follow-up reminder लगाएँ, और एक tap में client को call या WhatsApp करें.
+00:04:25.025 --> 00:04:39.880
+नाम या number से search करें, pending, approved या rejected से filter करें, follow-up reminder लगाएँ, और एक tap में client को call या WhatsApp करें.
 
-00:04:22.360 --> 00:04:25.422
+00:04:40.480 --> 00:04:43.196
 तेज़ धूप में काम कर रहे हैं?
 
-00:04:25.422 --> 00:04:28.763
+00:04:43.196 --> 00:04:46.159
 Theme button से light और dark बदलें.
 
-00:04:28.763 --> 00:04:35.537
+00:04:46.159 --> 00:04:52.168
 आपके projects आपके device पर रहते हैं; Company screen से उनका backup लें.
 
-00:04:35.537 --> 00:04:38.599
+00:04:52.168 --> 00:04:54.884
+तैयार example देखना है?
+
+00:04:54.884 --> 00:04:57.601
+Sample project खोलें.
+
+00:04:57.601 --> 00:05:00.317
 यही है WinCraft.
 
-00:04:38.599 --> 00:04:41.940
+00:05:00.317 --> 00:05:03.280
 Measure, design और quote, सब एक जगह.
