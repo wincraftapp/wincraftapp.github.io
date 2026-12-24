@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WinCraft: measure, design and quote aluminium windows on site</title>
 <meta name="description" content="WinCraft is a field studio for aluminium window and door fabricators. Measure on site, design the window and send a quotation PDF. Free to download on Google Play.">
+<link rel="canonical" href="https://wincraftapp.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WinCraft">
+<meta property="og:url" content="https://wincraftapp.github.io/">
 <meta property="og:title" content="WinCraft: stop typing sizes">
 <meta property="og:description" content="Measure on site, design the window, send the quotation. Free to download on Google Play.">
 <meta property="og:image" content="https://wincraftapp.github.io/assets/reel-poster.jpg">
@@ -13,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap">
-<link rel="stylesheet" href="site.css?v=13">
+<link rel="stylesheet" href="site.css?v=14">
 </head>
 <body>
 <header class="nav"><div class="wrap nav__row">
@@ -77,13 +81,13 @@
 <section class="band"><div class="wrap">
   <div class="head"><h2>A project for every site.</h2></div>
   <div class="tour">
-    <ul class="tour__list" role="tablist" aria-label="WinCraft screens">
-      <li role="presentation"><button role="tab" aria-selected="true" data-shot="assets/tab-studio.jpg"><b>Your studio</b><small>Every site and quotation in one place.</small></button></li>
-      <li role="presentation"><button role="tab" aria-selected="false" data-shot="assets/tab-site.jpg"><b>The site</b><small>Client, address, map link, date and notes.</small></button></li>
-      <li role="presentation"><button role="tab" aria-selected="false" data-shot="assets/tab-types.jpg"><b>The window</b><small>Sliding, casement, tilt &amp; turn, folding, louvre, arch, door and more.</small></button></li>
-      <li role="presentation"><button role="tab" aria-selected="false" data-shot="assets/tab-cards.jpg"><b>Every opening</b><small>By floor and room, each with its own mark.</small></button></li>
+    <ul class="tour__list" role="tablist" aria-orientation="vertical" aria-label="WinCraft screens">
+      <li role="presentation"><button type="button" role="tab" id="tab-studio" aria-controls="screen" aria-selected="true" data-shot="assets/tab-studio.jpg"><b>Your studio</b><small>Every site and quotation in one place.</small></button></li>
+      <li role="presentation"><button type="button" role="tab" id="tab-site" aria-controls="screen" aria-selected="false" tabindex="-1" data-shot="assets/tab-site.jpg"><b>The site</b><small>Client, address, map link, date and notes.</small></button></li>
+      <li role="presentation"><button type="button" role="tab" id="tab-types" aria-controls="screen" aria-selected="false" tabindex="-1" data-shot="assets/tab-types.jpg"><b>The window</b><small>Sliding, casement, tilt &amp; turn, folding, louvre, arch, door and more.</small></button></li>
+      <li role="presentation"><button type="button" role="tab" id="tab-cards" aria-controls="screen" aria-selected="false" tabindex="-1" data-shot="assets/tab-cards.jpg"><b>Every opening</b><small>By floor and room, each with its own mark.</small></button></li>
     </ul>
-    <div class="tablet" role="tabpanel" aria-label="Selected screen"><img id="shot" src="assets/tab-studio.jpg" alt="Your studio in WinCraft on a tablet" width="900" height="1440" loading="lazy"></div>
+    <div class="tablet" role="tabpanel" id="screen" aria-labelledby="tab-studio"><img id="shot" src="assets/tab-studio.jpg" alt="Your studio in WinCraft on a tablet" width="900" height="1440" loading="lazy"></div>
   </div>
 </div></section>
 
@@ -137,7 +141,7 @@
     <p class="walk__note" data-en="The laser chapter shows a simulated reading. Sample data only." data-hi="Laser chapter में simulated reading है. सिर्फ़ sample data.">The laser chapter shows a simulated reading. Sample data only.</p>
   </div>
   <div class="walk__device">
-    <video id="wt" controls playsinline preload="metadata" poster="assets/walkthrough-poster.jpg" width="720" height="1112" aria-label="WinCraft walkthrough on a tablet, 5 minutes 4 seconds, with English and Hindi subtitles">
+    <video id="wt" controls playsinline preload="metadata" poster="assets/walkthrough-poster.jpg" width="720" height="1112" aria-label="WinCraft walkthrough on a tablet, 5 minutes 3 seconds, with English and Hindi subtitles">
       <source src="assets/walkthrough.mp4" type="video/mp4">
       <track kind="subtitles" src="assets/walkthrough.en.vtt" srclang="en" label="English" default>
       <track kind="subtitles" src="assets/walkthrough.hi.vtt" srclang="hi" label="हिन्दी">
@@ -179,10 +183,23 @@
 <script>
 // Tour: the list changes the one pane beside it.
 const shot = document.getElementById('shot');
-document.querySelectorAll('.tour__list button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.tour__list button').forEach(o => o.setAttribute('aria-selected', o === b));
-  shot.src = b.dataset.shot; shot.alt = b.querySelector('b').textContent + ' in WinCraft';
-}));
+const tabs = [...document.querySelectorAll('.tour__list button')], pane = document.getElementById('screen');
+const pick = b => {
+  tabs.forEach(o => { o.setAttribute('aria-selected', o === b); o.tabIndex = o === b ? 0 : -1; });
+  pane.setAttribute('aria-labelledby', b.id);
+  shot.src = b.dataset.shot; shot.alt = b.querySelector('b').textContent + ' in WinCraft on a tablet';
+  // On a phone the screen sits below the list: bring it into view, or the change goes unseen.
+  if (matchMedia('(max-width: 960px)').matches) pane.scrollIntoView({ block: 'nearest' });
+};
+tabs.forEach((b, i) => {
+  b.addEventListener('click', () => pick(b));
+  b.addEventListener('keydown', e => {
+    const to = { ArrowDown: i + 1, ArrowUp: i - 1, Home: 0, End: tabs.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    const next = tabs[(to + tabs.length) % tabs.length]; next.focus({ preventScroll: true }); pick(next);
+  });
+});
 
 // Hero: the two sizes count up once, after the beam lands. The HTML already holds the final numbers.
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) [['rw', 1621, 1200], ['rh', 1324, 2000]].forEach(([id, to, delay]) => {
