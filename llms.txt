@@ -1,6 +1,6 @@
 # WinCraft
 
-> WinCraft is an Android field studio for aluminium window and door fabricators: measure on site, design the window and send a quotation PDF. On Google Play for Android in India.
+> WinCraft is an Android field studio for aluminium and uPVC window and door fabricators: measure on site, design the window and send a quotation PDF. On Google Play for Android in India.
 
 - Measure with a supported Bluetooth laser measure, or type the width and height.
 - Draw sliding, casement, tilt and turn, folding, louvre, arch, door and other windows.
@@ -15,3 +15,4 @@
 - [Home](https://wincraftapp.github.io/)
 - [Privacy policy](https://wincraftapp.github.io/privacy-policy.html)
 - [Instagram](https://www.instagram.com/wincraft.app/)
+- [YouTube](https://www.youtube.com/@wincraftapp)

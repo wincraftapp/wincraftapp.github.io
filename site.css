@@ -1,4 +1,6 @@
 /* WinCraft landing page: dark, like a site at dusk. One family (Archivo), light display weights, app blue for actions; laser red only for the beam in the hero. */
+/* Archivo, served from this site (licence: assets/fonts/OFL.txt) */
+@font-face { font-family: "Archivo"; src: url("assets/fonts/archivo-latin.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 :root {
   color-scheme: dark;
   --sheet: #070b12; --panel: #0e1521; --deep: #0a1019; --ink: #eef2f7; --ink-2: #9aa8b8; --line: #1d2836;
@@ -203,3 +205,13 @@ video:focus-visible { outline: 2px solid #8fb0ff; outline-offset: 3px; }
 .last__tablet img { border-radius: 17px 17px 0 0; }
 @media (max-width: 960px) { .last { grid-template-columns: minmax(0, 1fr); } .last > div:first-child { padding-bottom: 28px; } .last__tablet { max-height: 360px; } .stage { justify-content: start; } }
 @media (max-width: 560px) { .stage { grid-template-columns: minmax(0, 1fr); } }
+
+/* features: four lists whose rows line up */
+.specs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(4, auto); column-gap: var(--gap); margin-top: 56px; }
+.specs > div, .specs ul { display: grid; grid-template-rows: subgrid; }
+.specs > div { grid-row: span 4; }
+.specs ul { grid-row: span 3; }
+.specs h3 { padding-bottom: 16px; }
+.specs li { padding: 14px 0; border-top: 1px solid var(--line); color: var(--ink-2); }
+@media (max-width: 960px) { .specs { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; } .specs > div:nth-child(n+3) { margin-top: 40px; } }
+@media (max-width: 560px) { .specs { grid-template-columns: minmax(0, 1fr); } .specs > div:nth-child(n+2) { margin-top: 32px; } }

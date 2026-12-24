@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wincraftapp.github.io/sitemap.xml
