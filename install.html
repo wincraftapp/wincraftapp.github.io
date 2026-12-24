@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install WinCraft</title>
+<meta name="description" content="Get WinCraft on Google Play.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070b12">
+<link rel="icon" href="assets/logo-192.png">
+<link rel="stylesheet" href="site.css?v=14">
+<style>
+main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:24px;text-align:center}
+main img{border-radius:20px}
+main h1{font-size:2rem;margin:0}
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/logo-192.png" alt="" width="96" height="96">
+  <h1>Install WinCraft</h1>
+  <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=com.wincraft.app">Get it on Google Play</a>
+</main>
+<script>
+// Some in-app browsers block this jump; the button above is the fallback.
+location.replace(document.getElementById('play').href);
+</script>
+</body>
+</html>
