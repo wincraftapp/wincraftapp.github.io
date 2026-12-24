@@ -134,7 +134,7 @@
       <li><button type="button" data-t="260.81"><span class="t">4:20</span><span data-en="Project library and follow-ups" data-hi="Project library और follow-ups">Project library and follow-ups</span></button></li>
       <li><button type="button" data-t="280.18"><span class="t">4:40</span><span data-en="Tips" data-hi="Tips">Tips</span></button></li>
     </ol>
-    <p class="walk__note" data-en="The laser chapter shows a simulated reading. Demo data only." data-hi="Laser chapter में simulated reading है. सिर्फ़ demo data.">The laser chapter shows a simulated reading. Demo data only.</p>
+    <p class="walk__note" data-en="The laser chapter shows a simulated reading. Sample data only." data-hi="Laser chapter में simulated reading है. सिर्फ़ sample data.">The laser chapter shows a simulated reading. Sample data only.</p>
   </div>
   <div class="walk__device">
     <video id="wt" controls playsinline preload="metadata" poster="assets/walkthrough-poster.jpg" width="720" height="1112" aria-label="WinCraft walkthrough on a tablet, 5 minutes 4 seconds, with English and Hindi subtitles">
@@ -153,42 +153,16 @@
     <details><summary>Does WinCraft set my prices?</summary><p>No. You enter quantity and unit rate, and WinCraft totals the project.</p></details>
     <details><summary>Is WinCraft free?</summary><p>Yes. During launch every feature is free. Later, a few branding extras (your logo on the PDF, the worksheet PDF, the hardware specifications page and quotations without the small &ldquo;Made with WinCraft&rdquo; line) will be part of WinCraft Pro, a Google Play subscription. Projects, windows, drawings, the quotation PDF and backups stay free.</p></details>
     <details><summary>Where are my projects kept?</summary><p>On your device. No sign-in, no ads, with a daily backup and backup to a file you keep.</p></details>
-    <details><summary>How do I get it?</summary><p>Install WinCraft from <a href="https://play.google.com/store/apps/details?id=com.wincraft.app">Google Play</a>. To try new versions before everyone else, join the beta with the form below.</p></details>
+    <details><summary>How do I get it?</summary><p>Install WinCraft from <a href="https://play.google.com/store/apps/details?id=com.wincraft.app">Google Play</a>.</p></details>
   </div>
 </div></section>
 
-<section class="band band--paper" id="beta"><div class="wrap split">
+<section class="band band--paper" id="beta"><div class="wrap">
   <div>
     <h2 id="get">Get WinCraft on Google Play.</h2>
     <p class="lede">Free to download for Android phones and tablets in India.</p>
     <div class="hero__ctas"><a class="btn" href="https://play.google.com/store/apps/details?id=com.wincraft.app">Get it on Google Play</a></div>
-    <p class="lede">Want new versions first? Join the beta: we add your Gmail to the Google Play test.</p>
   </div>
-  <form id="f" class="signup" novalidate>
-    <div id="fields">
-      <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
-      <div class="field"><label for="gmail">Gmail address</label><input id="gmail" name="gmail" type="email" inputmode="email" autocomplete="email" required placeholder="you@gmail.com"><p class="hint">The account signed in to Play Store on your device.</p></div>
-      <div class="pair">
-        <div class="field"><label for="phone">WhatsApp (optional)</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"></div>
-        <div class="field"><label for="city">City (optional)</label><input id="city" name="city" autocomplete="address-level2"></div>
-      </div>
-      <div class="field"><label for="insta">Instagram username (optional)</label><input id="insta" name="insta" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="@yourname"></div>
-      <div class="field"><label for="work">What best describes you?</label>
-        <select id="work" name="work">
-          <option>Window / door fabricator</option>
-          <option>Contractor or builder</option>
-          <option>Architect or interior designer</option>
-          <option>Other</option>
-        </select></div>
-      <button class="btn" type="submit">Request beta access</button>
-      <p class="small" id="msg" role="status"></p>
-      <p class="small">Used only for beta access. <a href="privacy-policy.html">Privacy policy</a></p>
-    </div>
-    <div id="done">
-      <h3>Thank you.</h3>
-      <p id="donetext">You’re on the list. We’ll add your Gmail to the Google Play beta and message you.</p>
-    </div>
-  </form>
 </div></section>
 </main>
 
@@ -202,30 +176,6 @@
 </div></footer>
 
 <script>
-// Beta sign-up. FORM_ACTION: a Google Form "formResponse" URL with its entry ids; until set, the details go by e-mail.
-const FORM_ACTION = 'https://docs.google.com/forms/d/e/1FAIpQLSfFl1Y6rrq8B3uly28Ilko8HFQurtd9qMZEtXNdvsNPv6n3ig/formResponse';
-const ENTRY = { name: 'entry.960835226', gmail: 'entry.1089995100', phone: 'entry.1334987685', city: 'entry.96152735', work: 'entry.502158687', insta: 'entry.1239646842' };
-const f = document.getElementById('f'), msg = document.getElementById('msg');
-f.addEventListener('submit', async e => {
-  e.preventDefault();
-  const d = Object.fromEntries(new FormData(f));
-  for (const k in d) d[k] = d[k].trim();
-  if (!d.name) return say('Please enter your name.', 'name');
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.gmail)) return say('Please enter a valid email address.', 'gmail');
-  if (FORM_ACTION) {
-    const body = new URLSearchParams();
-    for (const k in ENTRY) if (ENTRY[k]) body.append(ENTRY[k], d[k]);
-    try { await fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body }); }
-    catch { return say('Could not send. Check your connection and try again.'); }
-    document.getElementById('donetext').textContent = "You’re on the list. We’ll add your Gmail to the Google Play beta and message you.";
-  } else {
-    const lines = [`Name: ${d.name}`, `Gmail: ${d.gmail}`, `WhatsApp: ${d.phone || '-'}`, `City: ${d.city || '-'}`, `Instagram: ${d.insta || '-'}`, `Work: ${d.work}`];
-    location.href = 'mailto:wincraftsupport@gmail.com?subject=' + encodeURIComponent('WinCraft beta request') + '&body=' + encodeURIComponent(lines.join('\n'));
-  }
-  document.getElementById('fields').style.display = 'none';
-  document.getElementById('done').style.display = 'block';
-});
-function say(t, id) { msg.textContent = t; if (id) document.getElementById(id).focus(); }
 // Tour: the list changes the one pane beside it.
 const shot = document.getElementById('shot');
 document.querySelectorAll('.tour__list button').forEach(b => b.addEventListener('click', () => {

@@ -11,6 +11,6 @@
 ## Links
 
 - [Google Play](https://play.google.com/store/apps/details?id=com.wincraft.app)
-- [Home and beta sign-up](https://wincraftapp.github.io/)
+- [Home](https://wincraftapp.github.io/)
 - [Privacy policy](https://wincraftapp.github.io/privacy-policy.html)
 - [Instagram](https://www.instagram.com/wincraft.app/)
