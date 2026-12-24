@@ -191,3 +191,15 @@ video:focus-visible { outline: 2px solid #8fb0ff; outline-offset: 3px; }
   .chapters { order: 2; }
   .walk__note { order: 3; }
 }
+
+/* hero drawing close-up; last section with the tablet rising from the bottom edge */
+.closeup { width: min(488px, 100%); padding: 8px; border-radius: 28px; }
+.closeup img { border-radius: 20px; }
+.stage { grid-template-columns: minmax(0, 488px) auto; }
+#beta { overflow: hidden; padding-bottom: 0; }
+.last { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--gap); align-items: center; }
+.last > div:first-child { padding-bottom: var(--band); }
+.last__tablet { align-self: start; max-height: 440px; border-bottom: 0; padding-bottom: 0; border-radius: 36px 36px 0 0; overflow: hidden; }
+.last__tablet img { border-radius: 17px 17px 0 0; }
+@media (max-width: 960px) { .last { grid-template-columns: minmax(0, 1fr); } .last > div:first-child { padding-bottom: 28px; } .last__tablet { max-height: 360px; } .stage { justify-content: start; } }
+@media (max-width: 560px) { .stage { grid-template-columns: minmax(0, 1fr); } }
