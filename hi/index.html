@@ -24,7 +24,7 @@
 <meta name="theme-color" content="#070b12">
 <link rel="icon" href="../assets/logo-192.png">
 <link rel="preload" href="../assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=18">
+<link rel="stylesheet" href="../site.css?v=19">
 </head>
 <body>
 <nav class="langs" aria-label="भाषा"><div class="wrap">
@@ -48,7 +48,7 @@
   <div class="hero__copy">
     <h1>साइज़ टाइप करना बंद।</h1>
     <p class="hero__sub">लेज़र से माप, सीधे कोटेशन तक।</p>
-    <p class="hero__body">WinCraft एल्युमिनियम और uPVC विंडो-दरवाज़े बनाने वालों के लिए है। साइट पर माप लें, विंडो डिज़ाइन करें और कोटेशन PDF भेजें।</p>
+    <p class="hero__body">WinCraft एल्युमिनियम और uPVC विंडो-दरवाज़े बनाने वालों के लिए है। टेप या लेज़र से माप लें, विंडो डिज़ाइन करें और कोटेशन PDF भेजें।</p>
     <div class="hero__ctas">
       <a class="btn" href="https://play.google.com/store/apps/details?id=com.wincraft.app&amp;referrer=utm_source%3Dwebsite%26utm_campaign%3Dhi-hero">Google Play से लें</a>
       <a class="link" href="#video">वीडियो देखें</a>
@@ -135,7 +135,7 @@
 <section class="band band--dark" id="video"><div class="wrap film">
   <div class="reel"><video src="../assets/reel-laser-site.mp4" poster="../assets/reel-poster.jpg" controls playsinline preload="none" aria-label="ब्लूटूथ लेज़र मीटर के साथ WinCraft, 45 सेकंड का वीडियो"></video></div>
   <div class="film__copy">
-    <h2>असली लेज़र के साथ देखें।</h2>
+    <h2>लेज़र से साइज़ भरते देखें।</h2>
     <p class="lede">45 सेकंड, मीटर से कोटेशन तक।</p>
   </div>
 </div></section>
@@ -247,7 +247,11 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches) [['rw', 1621, 1200]
   };
   sec.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => setLang(b.dataset.lang)));
   const chapters = [...sec.querySelectorAll('.chapters button')];
-  chapters.forEach((b) => b.addEventListener('click', () => { wt.currentTime = +b.dataset.t; wt.play().catch(() => {}); }));
+  chapters.forEach((b) => b.addEventListener('click', () => {
+    wt.currentTime = +b.dataset.t; wt.play().catch(() => {});
+    // On a phone the list sits below the video: bring the video back into view.
+    if (matchMedia('(max-width: 860px)').matches) wt.parentElement.scrollIntoView({ block: 'nearest' });
+  }));
   wt.addEventListener('timeupdate', () => {
     let cur = chapters[0]; for (const b of chapters) if (wt.currentTime >= +b.dataset.t) cur = b;
     chapters.forEach((b) => b.setAttribute('aria-current', b === cur ? 'true' : 'false'));
